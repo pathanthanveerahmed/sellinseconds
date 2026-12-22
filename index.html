@@ -3,14 +3,15 @@
 <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="Sell or exchange your phone, iPad, or laptop instantly. Get free pickup, instant quotes &amp; best price across brands like Apple, Samsung, Dell &amp; more. Trusted gadget repair &amp; buyback platform." name="description"/>
+  <meta content="Sell, buy, exchange or repair iPhone, MacBook, iPad &amp; gadgets in Hoodi, Bangalore. Instant quote, instant payment &amp; chip-level repair at SellInSeconds." name="description"/>
   <meta content="sell gadgets, trade-in phones, sell mobile, used phones, sell laptops, sell tablets, gadget repair, buy pre-owned gadgets, electronics trade-in" name="keywords"/>
   <meta content="Sell In Seconds" name="author"/>
-  <meta content="index, follow, max-image-preview:large" name="robots"/>
+  <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
   <meta content="#007bff" name="theme-color"/>
-  <title>Sell, Buy &amp; Repair Apple Devices in Bangalore | SellInSeconds</title>
+  <title>Sell, Buy &amp; Repair Gadgets in Bangalore | SellInSeconds</title>
   <link href="https://www.sellinseconds.in/" rel="canonical"/>
   <link rel="alternate" hreflang="en-IN" href="https://www.sellinseconds.in/"/>
+  <link rel="alternate" hreflang="x-default" href="https://www.sellinseconds.in/"/>
   <link href="https://www.sellinseconds.in/fevicon.ico" rel="icon" type="image/x-icon"/>
   <link href="/manifest.json" rel="manifest"/>
 
@@ -23,7 +24,9 @@
   <meta content="https://www.sellinseconds.in/fbpreview.jpg" property="og:image"/>
   <meta property="og:image:width" content="1200"/>
   <meta property="og:image:height" content="630"/>
-  <meta content="https://www.sellinseconds.in" property="og:url"/>
+  <meta content="https://www.sellinseconds.in/" property="og:url"/>
+  <meta content="en_IN" property="og:locale"/>
+  <meta content="SellInSeconds - sell, buy, exchange and repair gadgets in Bangalore" property="og:image:alt"/>
   <meta content="website" property="og:type"/>
   <meta content="Sell In Seconds" property="og:site_name"/>
 
@@ -34,6 +37,7 @@
   <meta content="Sell, Buy, Exchange &amp; Repair Gadgets Instantly" property="twitter:title"/>
   <meta content="Get instant quotes for selling your iPhone, MacBook, Android devices, and more." property="twitter:description"/>
   <meta content="https://www.sellinseconds.in/fbpreview.jpg" name="twitter:image"/>
+  <meta content="SellInSeconds - sell, buy, exchange and repair gadgets in Bangalore" name="twitter:image:alt"/>
   <meta name="facebook-domain-verification" content="lc27srs0j7so4629qx9l5dtq1f460x" />
 
   <!-- Fonts -->
@@ -107,7 +111,9 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Sell In Seconds",
-    "url": "https://www.sellinseconds.in",
+    "url": "https://www.sellinseconds.in/",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "275" },
+    "sameAs": ["https://x.com/thanveerahmed","https://www.facebook.com/rush4phone","https://www.instagram.com/apple.speaks/","https://www.youtube.com/@telwin9616"],
     "image": "https://www.sellinseconds.in/08e765b4-2020-a01c-84cc-874afb30e405.jpeg",
     "telephone": "+919886566379",
     "address": {
@@ -142,12 +148,6 @@
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sellinseconds.in/" },
       { "@type": "ListItem", "position": 2, "name": "Sell, Buy & Repair", "item": "https://www.sellinseconds.in/#contact-form" }
     ]
-  }</script>
-  <script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "SellInSeconds Gadget Services",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "275" }
   }</script>
 
   <style>
@@ -208,7 +208,7 @@
       inset: 0;
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       object-position: center;
       filter: brightness(0.75) contrast(1.1);
       z-index: 1;
@@ -494,7 +494,7 @@
       border: 1px solid #e0e0e0;
     }
     .blog-post-card a { text-decoration: none; color: inherit; }
-    .blog-post-card img { width: 100%; height: 170px; object-fit: cover; }
+    .blog-post-card img { width: 100%; height: 170px; object-fit: contain; }
     .blog-post-card h3 {
       font-size: 1.2rem;
       font-weight: 600;
@@ -615,8 +615,24 @@
 .no-nonsense-heading{text-shadow:0 2px 14px rgba(0,0,0,.18)}
 .image-container{transition:transform .25s,box-shadow .25s}
 
+.seo-main-heading{font-size:clamp(1.85rem,4vw,2.7rem);font-weight:700;margin-bottom:1.2rem}
 .trust-line{margin-top:14px;font-weight:800;color:#333;background:#fff;padding:10px 18px;border-radius:999px;box-shadow:0 0 12px rgba(251,188,5,.45);display:inline-block}
 .image-container:nth-child(1){border-color:#4285F4}.image-container:nth-child(2){border-color:#34A853}.image-container:nth-child(3){border-color:#FBBC05}.image-container:nth-child(4){border-color:#EA4335}
+
+.call-line{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;max-width:900px}
+.wa-channel-link{font-size:.95rem;padding:8px 14px;order:1}
+.call-link{order:2;margin-left:auto}
+.cta-buttons{order:3;width:100%;justify-content:center}
+.deals-button{font-size:.95rem;padding:9px 18px}
+@media(max-width:600px){.header-image{object-fit:contain;background:#000}}
+
+.header-top-text{display:block;left:14px;width:auto;text-align:left;top:10px}
+.header-main-slogan{left:auto;right:14px;transform:none;width:auto;text-align:right;bottom:auto;top:10px}
+.header-main-slogan span{font-size:clamp(.95rem,2.5vw,1.4rem)}
+.call-line{flex-direction:row;flex-wrap:nowrap;gap:8px;justify-content:center}
+.call-link,.wa-channel-link,.deals-button{font-size:.85rem;padding:8px 12px;border-radius:999px;background:#fff;white-space:nowrap}
+.cta-buttons{width:auto;flex-wrap:nowrap;gap:8px}
+@media(max-width:600px){.call-line{flex-wrap:wrap}.header-main-slogan{max-width:55%}}
 </style>
 </head>
 <body>
@@ -628,6 +644,8 @@
       loading="eager"
       fetchpriority="high"
       decoding="async"
+      width="2352"
+      height="383"
       src="https://www.sellinseconds.in/08e765b4-2020-a01c-84cc-874afb30e405.jpeg"
     />
     <div class="header-main-slogan"><span>Trade Your Gadget in Seconds</span></div>
@@ -635,7 +653,7 @@
 
   <main>
     <section class="hero-intro">
-      <h2 class="no-nonsense-heading">No App. No Questions. Instant Trade-In</h2>
+      <h1 class="no-nonsense-heading">No App. No Questions. Instant Trade-In</h1>
       <div class="call-line">
         <a class="call-link" href="tel:+919886566379">
           Help Desk: <span class="num">9886566379</span>
@@ -643,14 +661,14 @@
         <div class="cta-buttons">
           <a class="wa-channel-link" href="https://whatsapp.com/channel/0029Va6S8R33wtb0kfH5rY33" target="_blank" rel="noopener noreferrer">
             <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" loading="lazy" width="24" height="24"/>
-            <span>WhatsApp Channel</span>
+            <span>WhatsApp Channel • Join</span>
           </a>
           <a class="deals-button" href="https://www.sellinseconds.in/deals">
             ⚡ View Today’s Deals
           </a>
         </div>
       </div>
-    <div class="trust-line">⭐ 4.9 (275 reviews) • Instant Payment • Hoodi, Bangalore</div></section>
+    </section>
 
     <section class="image-grid-section">
       <h2 class="visually-hidden">Choose Gadget Category</h2>
@@ -751,7 +769,7 @@
     </section>
 
     <section class="hero-intro">
-      <h1>Sell, Buy, Exchange &amp; Repair Mobile Devices, Laptops &amp; Tablets.</h1>
+      <h2 class="seo-main-heading">Sell, Buy, Exchange &amp; Repair Mobile Devices, Laptops &amp; Tablets.</h2>
       <p>From selling used gadgets, buying pre-owned devices, seamless trade-ins, and easy exchanges, to expert repairs for mobile phones, laptops, and tablets, select your gadget category below. Sell In Seconds offers simple, straightforward solutions for all your electronic needs. Get instant quotes for selling your iPhone, MacBook, Apple Watch, Android phones, and more. We also specialize in chip-level repairs and comprehensive gadget servicing.</p>
     </section>
 
@@ -781,7 +799,15 @@
       <p><b>Contact : i for Apple, Opp. Bharat Petrol Pump, ITPL Main Road, Hoodi, Bangalore 560048. Phone : 9886566379</b></p>
     </div>
 
-    <section class="blog-posts-section">
+        <section class="hero-intro" aria-label="Frequently asked questions">
+      <h2>Frequently Asked Questions</h2>
+      <h3>How do I sell my old iPhone?</h3>
+      <p>Select 'Mobile Phone', fill the form, and get an instant quote for your iPhone.</p>
+      <h3>Can I get chip-level repairs for my laptop?</h3>
+      <p>Yes, we specialize in chip-level motherboard repairs for laptops and other gadgets.</p>
+    </section>
+
+<section class="blog-posts-section">
       <h2>Our Latest Blogs</h2>
       <div class="blog-grid">
         <article class="blog-post-card">
