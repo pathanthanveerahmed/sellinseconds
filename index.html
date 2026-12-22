@@ -633,6 +633,18 @@
 .call-link,.wa-channel-link,.deals-button{font-size:.85rem;padding:8px 12px;border-radius:999px;background:#fff;white-space:nowrap}
 .cta-buttons{width:auto;flex-wrap:nowrap;gap:8px}
 @media(max-width:600px){.call-line{flex-wrap:wrap}.header-main-slogan{max-width:55%}}
+
+/* Alignment fix */
+.header-top-text{top:12px;left:16px;font-size:1.05rem;line-height:1.2}
+.header-main-slogan{top:12px;right:16px;line-height:1.2}
+.header-main-slogan span{font-size:1.05rem}
+.call-line{display:flex;flex-direction:row;flex-wrap:nowrap;gap:6px;justify-content:center;align-items:center;width:100%}
+.cta-buttons{display:contents}
+.call-link{order:1;margin:0;background:#fff;padding:8px 10px;border-radius:999px;font-size:.78rem}
+.wa-channel-link{order:2;font-size:.78rem;padding:8px 10px;gap:5px}
+.wa-channel-link img{width:16px;height:16px}
+.deals-button{order:3;font-size:.78rem;padding:8px 10px;color:#fff;background:linear-gradient(135deg,#ff9800,#ff5722)}
+@media(max-width:600px){.call-link,.wa-channel-link,.deals-button{font-size:.72rem;padding:7px 8px}}
 </style>
 </head>
 <body>
