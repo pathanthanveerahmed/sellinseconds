@@ -86,3 +86,4 @@ try {
 } catch (err) {
   console.error("❌ Failed to write buygallery.html:", err);
   process.exit(1);
+}
