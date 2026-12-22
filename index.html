@@ -634,17 +634,24 @@
 .cta-buttons{width:auto;flex-wrap:nowrap;gap:8px}
 @media(max-width:600px){.call-line{flex-wrap:wrap}.header-main-slogan{max-width:55%}}
 
-/* Alignment fix */
-.header-top-text{top:12px;left:16px;font-size:1.05rem;line-height:1.2}
-.header-main-slogan{top:12px;right:16px;line-height:1.2}
-.header-main-slogan span{font-size:1.05rem}
-.call-line{display:flex;flex-direction:row;flex-wrap:nowrap;gap:6px;justify-content:center;align-items:center;width:100%}
-.cta-buttons{display:contents}
-.call-link{order:1;margin:0;background:#fff;padding:8px 10px;border-radius:999px;font-size:.78rem}
-.wa-channel-link{order:2;font-size:.78rem;padding:8px 10px;gap:5px}
-.wa-channel-link img{width:16px;height:16px}
-.deals-button{order:3;font-size:.78rem;padding:8px 10px;color:#fff;background:linear-gradient(135deg,#ff9800,#ff5722)}
-@media(max-width:600px){.call-link,.wa-channel-link,.deals-button{font-size:.72rem;padding:7px 8px}}
+/* Final mobile capsule line fix */
+.header-top-text{white-space:nowrap}
+.header-main-slogan{white-space:nowrap}
+.call-line{display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:center;align-items:center;gap:6px}
+.cta-buttons{display:flex;flex-direction:row;flex-wrap:nowrap;width:auto;gap:6px}
+.call-link,.wa-channel-link,.deals-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;width:auto;max-width:none;white-space:nowrap;border-radius:999px;background:#fff;font-size:.85rem;line-height:1;padding:9px 13px;box-sizing:border-box}
+.wa-channel-link img{width:16px;height:16px;flex:0 0 auto}
+@media(max-width:600px){
+  .hero-intro{padding-left:8px;padding-right:8px}
+  .header-top-text{font-size:.82rem;left:10px;top:8px}
+  .header-main-slogan{right:10px;top:8px;max-width:none}
+  .header-main-slogan span{font-size:.82rem}
+  .call-line{gap:4px;width:100%}
+  .cta-buttons{flex-direction:row;width:auto;gap:4px}
+  .call-link,.wa-channel-link,.deals-button{width:auto;max-width:none;font-size:.64rem;padding:7px 6px;letter-spacing:-.2px}
+  .hide-mobile{display:none}
+  .wa-channel-link img{width:13px;height:13px}
+}
 </style>
 </head>
 <body>
@@ -673,10 +680,10 @@
         <div class="cta-buttons">
           <a class="wa-channel-link" href="https://whatsapp.com/channel/0029Va6S8R33wtb0kfH5rY33" target="_blank" rel="noopener noreferrer">
             <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" loading="lazy" width="24" height="24"/>
-            <span>WhatsApp Channel • Join</span>
+            <span>WhatsApp Channel</span>
           </a>
           <a class="deals-button" href="https://www.sellinseconds.in/deals">
-            ⚡ View Today’s Deals
+            ⚡ <span class="hide-mobile">View </span>Today’s Deals
           </a>
         </div>
       </div>
