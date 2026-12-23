@@ -82,7 +82,7 @@ const price =
     ? priceMatch[1]
     : "0";
 
-// Step 5: Generate cards HTML
+const cacheBust = data.updated || Date.now(); // Cache-bust reused 1.webp-30.webp filenames
 const cardsHTML = validCards.map(item => {
 
   const badge =
@@ -106,7 +106,7 @@ const cardsHTML = validCards.map(item => {
         ${badge}
 
         <img
-          src="/dynamic/images/${item.filename}"
+          src="/dynamic/images/${item.filename}?v=${cacheBust}"
           alt="Buy ${item.name} on SellInSeconds"
         />
 
@@ -167,11 +167,11 @@ try {
 
 // Step 7: Inject values
 const output = template
-  .replace("{{CARDS}}", cardsHTML)
+  .replace(/{{CACHE_BUST}}/g, cacheBust).replace("{{CARDS}}", cardsHTML)
   .replace("{{ACTIVE_ID}}", active)
   .replace(/{{TOP_TITLE}}/g, topTitle)
   .replace(/{{TOP_DESC}}/g, topDesc)
-  .replace(/{{TOP_FILENAME}}/g, topFilename)
+  .replace(/{{TOP_FILENAME}}/g, `${topFilename}?v=${cacheBust}`)
   .replace(/{{PRICE}}/g, price);
 
 // Step 8: Write file
