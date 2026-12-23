@@ -15,7 +15,7 @@ try {
   process.exit(1);
 }
 
-const images = data.images || [];
+const cacheBust = data.updated || Date.now(); const images = data.images || [];
 const sequences = data.sequences || [];
 
 let template;
@@ -34,7 +34,7 @@ sequences.forEach((sequence, i) => {
     return `
       <div class="card" id="product-${item.id}">
         <picture>
-          <img src="/dynamic/images/${item.filename}" alt="Buy ${item.name} on SellInSeconds" />
+          <img src="/dynamic/images/${item.filename}?v=${cacheBust}" alt="Buy ${item.name} on SellInSeconds" />
         </picture>
         <div class="card-description">
           <div class="card-title">${item.name}</div>
@@ -47,7 +47,7 @@ sequences.forEach((sequence, i) => {
   const html = template
     .replace(/{{TITLE}}/g, (first?.name || "SellInSeconds").replace(/,\s*(₹)/, ' ₹').replace(/(\d+)\s+%/g, '$1%'))
     .replace(/{{DESCRIPTION}}/g, first?.description || "Best Used Phones, Tablets, Laptops")
-    .replace(/{{FILENAME}}/g, first?.filename || "og.png")
+    .replace(/{{FILENAME}}/g, `${first?.filename || "og.png"}?v=${cacheBust}`)
     .replace(/{{PRICE}}/g, (first?.name.match(/Rs\.?\s*(\d+)/i)?.[1] || "0"))
     .replace(/{{PAGE}}/g, targetId);
 
