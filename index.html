@@ -686,6 +686,32 @@
 .call-link,.wa-channel-link,.deals-button{flex:0 1 auto!important;min-width:0!important}
 @media(max-width:700px){.call-link,.wa-channel-link,.deals-button{font-size:11px!important;padding:6px 7px!important;height:34px!important}}
 .call-link{order:1!important}.deals-button{order:2!important}.wa-channel-link{order:3!important}
+.call-line{justify-content:center!important;gap:10px!important;margin-left:auto!important;margin-right:auto!important}.call-link,.wa-channel-link,.deals-button{animation:none!important}
+</style>
+
+<style>
+/* Mini-Dora verified fix 2026-12-22: no overlap, no empty space below logos */
+:root{--header-height:118px}
+header.header{height:var(--header-height)!important;background:#050b16!important}
+.header-image{top:28px!important;bottom:auto!important;left:0!important;width:100%!important;height:90px!important;object-fit:cover!important;object-position:center 52%!important}
+.header-top-text{display:block!important;top:5px!important;left:14px!important;width:auto!important;text-align:left!important;font-size:17px!important;line-height:1.2!important;white-space:nowrap!important}
+.header-main-slogan{top:5px!important;bottom:auto!important;left:auto!important;right:14px!important;transform:none!important;width:auto!important;text-align:right!important;white-space:nowrap!important;line-height:1.2!important}
+.header-main-slogan span{font-size:17px!important;line-height:1.2!important}
+.call-line{display:flex!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:center!important;gap:6px!important;width:100%!important;max-width:640px!important;margin:0 auto!important;overflow:visible!important}
+.cta-buttons{display:contents!important}
+.call-link,.wa-channel-link,.deals-button{height:36px!important;flex:0 1 auto!important;min-width:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;padding:6px 12px!important;font-size:13px!important;line-height:1!important;white-space:nowrap!important;box-sizing:border-box!important;animation:none!important;transform:none!important}
+.call-link{order:1!important}.deals-button{order:2!important}.wa-channel-link{order:3!important}
+.hero-intro{padding:8px 8px 4px!important;margin:0!important}
+@media(max-width:700px){
+ :root{--header-height:92px}
+ .header-image{height:64px!important}
+ .header-top-text{left:10px!important;font-size:13px!important}
+ .header-main-slogan{right:10px!important}
+ .header-main-slogan span{font-size:13px!important}
+ .call-line{gap:5px!important;padding:0 4px!important;box-sizing:border-box!important}
+ .call-link,.wa-channel-link,.deals-button{height:34px!important;font-size:11px!important;padding:6px 7px!important}
+ .hide-mobile{display:none!important}
+}
 </style>
 </head>
 <body>
