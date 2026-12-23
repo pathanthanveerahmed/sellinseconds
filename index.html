@@ -994,9 +994,9 @@ header.header *{text-shadow:none!important}.header-main-slogan,.header-main-slog
         modal.style.display = 'block';
       }
 
-      function hideModal() {
+      let focusNameAfterModal = false; function hideModal() { const shouldFocusName = focusNameAfterModal; focusNameAfterModal = false;
         if (!modal) return;
-        modal.style.display = 'none';
+        modal.style.display = 'none'; if (shouldFocusName) { sessionStorage.setItem('formPopupShown', 'true'); const focusName = () => { nameInput.focus({ preventScroll: true }); nameInput.scrollIntoView({ behavior: 'smooth', block: 'center' }); }; requestAnimationFrame(focusName); setTimeout(focusName, 350); }
       }
 
       if (modalCloseButton) {
@@ -1066,7 +1066,7 @@ header.header *{text-shadow:none!important}.header-main-slogan,.header-main-slog
             }
           }
 
-          showModal("No questions needed. Just share your name & number — we'll do the rest. Call: 98865 66379 for priority assistance 🙏");
+          focusNameAfterModal = true; showModal("No questions needed. Just share your name & number — we'll do the rest. Call: 98865 66379 for priority assistance 🙏");
 
           if (contactForm) {
             contactForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
