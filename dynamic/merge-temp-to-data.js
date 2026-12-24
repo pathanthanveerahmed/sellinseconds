@@ -37,7 +37,7 @@ try {
 
 if (!data.images || !Array.isArray(data.images)) data.images = [];
 
-const newEntry = cleanEntry(temp);
+const newEntry = cleanEntry({ ...temp, sold: false }); // New upload/update reuses this ID in the next loop: clear any SOLD badge from the previous product. Existing untouched items keep sold via cleanEntry above.
 const index = data.images.findIndex(item => item.id === newEntry.id);
 
 if (index >= 0) {
