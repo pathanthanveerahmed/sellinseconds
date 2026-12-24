@@ -10,7 +10,7 @@ function cleanUTF(str) {
 
 function cleanEntry(entry) {
   return {
-    id: parseInt(entry.id),
+    id: parseInt(entry.id), ...(entry.sold ? { sold: true } : {}),
     name: cleanUTF(entry.name).trim(),
     description: cleanUTF(entry.description).trim(),
     filename: cleanUTF(entry.filename).trim()
