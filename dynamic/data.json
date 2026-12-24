@@ -1058,6 +1058,7 @@
     },
     {
       "id": 16,
+      "sold": true,
       "name": "APPLE iPhone 17 Pro Max, ₹92999",
       "description": "",
       "filename": "16.webp"
@@ -1070,6 +1071,7 @@
     },
     {
       "id": 18,
+      "sold": true,
       "name": "APPLE iPhone 16 Pro Max, ₹72000",
       "description": "",
       "filename": "18.webp"
