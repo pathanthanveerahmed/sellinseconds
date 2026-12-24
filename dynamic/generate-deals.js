@@ -86,7 +86,7 @@ const cacheBust = data.updated || Date.now(); // Cache-bust reused 1.webp-30.web
 const cardsHTML = validCards.map(item => {
 
   const badge =
-    item.isNew
+    item.sold ? '<span class="badge badge-sold">SOLD</span>' : item.isNew
       ? `<span class="badge">NEW</span>`
       : '';
 
@@ -99,7 +99,7 @@ const cardsHTML = validCards.map(item => {
       : '';
 
   return `
-    <div class="card" id="card-${item.id}" data-id="${item.id}">
+    <div class="card${item.sold ? " sold" : ""}" id="card-${item.id}" data-id="${item.id}">
 
       <div class="img-wrapper">
 
@@ -125,16 +125,16 @@ const cardsHTML = validCards.map(item => {
     <div class="whatsapp-buttons-row">
 
   <a
-    class="single-wa-btn"
+    class="single-wa-btn${item.sold ? " disabled" : ""}"
     href="https://wa.me/919886566379?text=Hi%2C%20I%27m%20interested%20in%20this%20item%3A%20https%3A%2F%2Fwww.sellinseconds.in%2Fdynamic%2Fwacust%2F${item.id}.html"
-    target="_blank"
+    target="_blank" ${item.sold ? 'tabindex="-1" aria-disabled="true"' : ""}
   >
 
     <img
       src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
     />
 
-    Interested?
+    ${item.sold ? "Sold Out" : "Interested?"}
 
   </a>
 
