@@ -1,6 +1,6 @@
 {
-  "active": 24,
-  "updated": 1798113580022,
+  "active": 25,
+  "updated": 1798176877199,
   "sequences": [
     [
       1,
@@ -1114,9 +1114,8 @@
     },
     {
       "id": 25,
-      "sold": true,
-      "name": "VIVO S2, 8GB, 256GB, 1 MONTH OLD, ₹32999",
-      "description": "",
+      "name": "APPLE MacBook Neo, ₹53000",
+      "description": "8 GB RAM, 256 GB SSD💾, 2 MONTHS OLD, WITH APPLECARE SERVICES",
       "filename": "25.webp"
     },
     {
