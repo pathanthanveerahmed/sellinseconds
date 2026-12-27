@@ -1,6 +1,6 @@
 {
-  "active": 3,
-  "updated": 1798356138408,
+  "active": 4,
+  "updated": 1798360369102,
   "sequences": [
     [
       1,
@@ -984,9 +984,8 @@
     },
     {
       "id": 4,
-      "sold": true,
-      "name": "Apple Pencil Pro, 6 MONTHS OLD, ₹5999",
-      "description": "",
+      "name": "Dell Inspiron 5410, ₹36999",
+      "description": "16 GB RAM, 512 GB SSD💾, 14 INCHES DISPLAY, 360 2-IN-1 I7 11TH GEN TOUCH FACE FINGERPRINT",
       "filename": "4.webp"
     },
     {
