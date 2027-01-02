@@ -1,7 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-  <meta charset="utf-8"/>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QMV442HBWL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QMV442HBWL');</script>
+<meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <meta content="Sell, buy, exchange or repair iPhone, MacBook, iPad &amp; gadgets in Hoodi, Bangalore. Instant quote, instant payment &amp; chip-level repair at SellInSeconds." name="description"/>
   <meta content="sell gadgets, trade-in phones, sell mobile, used phones, sell laptops, sell tablets, gadget repair, buy pre-owned gadgets, electronics trade-in" name="keywords"/>
@@ -1163,25 +1166,8 @@ header.header *{text-shadow:none!important}.header-main-slogan,.header-main-slog
         });
       }
 
-      // Defer analytics and service worker until after initial load
       window.addEventListener('load', function () {
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { window.dataLayer.push(arguments); }
-        window.gtag = gtag;
-        gtag('js', new Date());
-        gtag('config', 'G-QMV442HBWL');
-
-        const gaScript = document.createElement('script');
-        gaScript.async = true;
-        gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-QMV442HBWL';
-        document.body.appendChild(gaScript);
-
-        const gtmScript = document.createElement('script');
-        gtmScript.async = true;
-        gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-W22W9HTQ';
-        document.body.appendChild(gtmScript);
-
-        if ('serviceWorker' in navigator) {
+          if ('serviceWorker' in navigator) {
           navigator.serviceWorker.register('https://www.sellinseconds.in/sw.js').catch(function () {});
         }
       });
